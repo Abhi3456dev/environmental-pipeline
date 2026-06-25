@@ -1,14 +1,11 @@
 """
 etl_pipeline.py
 ----------------
-A small but realistic ETL pipeline for environmental monitoring data.
-
-WHY THIS EXISTS
-    Built as a portfolio project for data engineering / data management
-    roles. It demonstrates the core loop most ETL/data-eng job descriptions
-    ask for: pull data from multiple heterogeneous sources (CSV + Excel),
-    validate and clean it, and load it into a SQL database — with every
-    rejected/corrected row traceable in a data-quality log.
+ETL pipeline for environmental monitoring data: pulls readings from two
+different sources (an automated sensor CSV export and a manually entered
+Excel field sheet), validates and cleans them, and loads them into a SQL
+database. Every rejected or corrected row is traceable in a data-quality
+log instead of disappearing silently.
 
 SOURCES (data/)
     air_quality_sensor_export.csv     -- automated sensor feed
